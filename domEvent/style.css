@@ -34,3 +34,9 @@
   cursor: pointer;
 } 
 */
+.container {
+  width: 400px;
+  height: 200vh;
+  border: 1px solid #000;
+  position: relative;
+}

@@ -82,30 +82,78 @@
 //   myForm.reset();
 // }
 
-document.querySelector("#video").addEventListener("play", function () {
-  console.log("Video is playing");
+// document.querySelector("#video").addEventListener("play", function () {
+//   console.log("Video is playing");
+// });
+
+// document.querySelector("#video").addEventListener("canplay", function () {
+//   console.log("Video can play");
+// });
+
+// document.querySelector("#video").addEventListener("pause", function () {
+//   console.log("Video is paused");
+// });
+
+// document.querySelector("#video").addEventListener("timeupdate", function () {
+//   console.log("Video time updated");
+// });
+
+// document.querySelector("#video").addEventListener("playing", function () {
+//   console.log("Video is playing");
+// });
+
+// document.querySelector("#video").addEventListener("ended", function () {
+//   console.log("Video has ended Thanks for watching");
+// });
+
+// document.querySelector("#video").addEventListener("volumechange", function () {
+//   console.log("Video volume changed");
+// });
+// load and unload events
+// window.addEventListener("load", function () {
+//   console.log("Page is loaded");
+// });
+
+// window.addEventListener("unload", function () {
+//   console.log("Page is unloaded");
+// });
+
+window.addEventListener("scroll", function () {
+  console.log("Page is scrolled");
+  console.log(window.scrollY);
 });
 
-document.querySelector("#video").addEventListener("canplay", function () {
-  console.log("Video can play");
+window.addEventListener("resize", function () {
+  console.log("Page is resized");
+  console.log(window.innerWidth);
+  console.log(window.innerHeight);
+  console.log(window.outerWidth);
+  console.log(window.outerHeight);
 });
 
-document.querySelector("#video").addEventListener("pause", function () {
-  console.log("Video is paused");
+window.addEventListener("mousemove", function (event) {
+  console.log("Mouse is moved");
+  console.log(event.clientX);
+  console.log(event.clientY);
+  console.log(event.screenX);
+  console.log(event.screenY);
+  console.log(event.pageX);
+  console.log(event.pageY);
 });
 
-document.querySelector("#video").addEventListener("timeupdate", function () {
-  console.log("Video time updated");
+window.addEventListener("mousedown", function (event) {
+  console.log("Mouse is down");
+  console.log(event.clientX);
 });
 
-document.querySelector("#video").addEventListener("playing", function () {
-  console.log("Video is playing");
+window.addEventListener("mouseup", function (event) {
+  console.log("Mouse is up");
+  console.log(event.clientX);
 });
 
-document.querySelector("#video").addEventListener("ended", function () {
-  console.log("Video has ended Thanks for watching");
-});
-
-document.querySelector("#video").addEventListener("volumechange", function () {
-  console.log("Video volume changed");
+const varName = document.querySelector("details");
+details.addEventListener("toggle", function (event) {
+  console.log("Details is toggled");
+  console.log(event.target.open);
+  console.log(event.target);
 });
