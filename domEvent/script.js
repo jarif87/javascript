@@ -118,42 +118,42 @@
 //   console.log("Page is unloaded");
 // });
 
-window.addEventListener("scroll", function () {
-  console.log("Page is scrolled");
-  console.log(window.scrollY);
-});
+// window.addEventListener("scroll", function () {
+//   console.log("Page is scrolled");
+//   console.log(window.scrollY);
+// });
 
-window.addEventListener("resize", function () {
-  console.log("Page is resized");
-  console.log(window.innerWidth);
-  console.log(window.innerHeight);
-  console.log(window.outerWidth);
-  console.log(window.outerHeight);
-});
+// window.addEventListener("resize", function () {
+//   console.log("Page is resized");
+//   console.log(window.innerWidth);
+//   console.log(window.innerHeight);
+//   console.log(window.outerWidth);
+//   console.log(window.outerHeight);
+// });
 
-window.addEventListener("mousemove", function (event) {
-  console.log("Mouse is moved");
-  console.log(event.clientX);
-  console.log(event.clientY);
-  console.log(event.screenX);
-  console.log(event.screenY);
-  console.log(event.pageX);
-  console.log(event.pageY);
-});
+// window.addEventListener("mousemove", function (event) {
+//   console.log("Mouse is moved");
+//   console.log(event.clientX);
+//   console.log(event.clientY);
+//   console.log(event.screenX);
+//   console.log(event.screenY);
+//   console.log(event.pageX);
+//   console.log(event.pageY);
+// });
 
-window.addEventListener("mousedown", function (event) {
-  console.log("Mouse is down");
-  console.log(event.clientX);
-});
+// window.addEventListener("mousedown", function (event) {
+//   console.log("Mouse is down");
+//   console.log(event.clientX);
+// });
 
-window.addEventListener("mouseup", function (event) {
-  console.log("Mouse is up");
-  console.log(event.clientX);
-});
+// window.addEventListener("mouseup", function (event) {
+//   console.log("Mouse is up");
+//   console.log(event.clientX);
+// });
 
-const varName = document.querySelector("details");
-details.addEventListener("toggle", function (event) {
-  console.log("Details is toggled");
-  console.log(event.target.open);
-  console.log(event.target);
-});
+// const varName = document.querySelector("details");
+// details.addEventListener("toggle", function (event) {
+//   console.log("Details is toggled");
+//   console.log(event.target.open);
+//   console.log(event.target);
+// });
