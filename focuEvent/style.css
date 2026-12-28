@@ -1,0 +1,17 @@
+/* Default / blurred state */
+#input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 2px solid #93c5fd;
+  background-color: #dbeafe; /* Light Blue */
+  color: #1e3a8a;
+  border-radius: 20px;
+  outline: none;
+}
+
+/* When the input is focused */
+#input:focus {
+  border-color: #16a34a;
+  background-color: #dcfce7; /* Light Green */
+  color: #14532d;
+}
